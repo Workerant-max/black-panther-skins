@@ -23,6 +23,7 @@ Eleven recolours for Black Panther, made for the **Polar Panther** costume and t
 - The Polar Panther costume and the default suit
 - Claws, dash, spear and ultimate effects
 - The KO prompt
+- The body glow when health is low
 - Hero icons and portraits
 - A bigger Vibranium Mark on enemies (its own file, so you can switch it off)
 
@@ -57,9 +58,11 @@ Use **one skin at a time**. They all change the same files, so two at once will 
 
 To remove a skin, close the game and delete its files from `~mods`.
 
-## KO prompt only
+## Extras for Void, Nebula and Electric Blue
 
-[KO-Prompts.zip](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/KO-Prompts.zip) has matching KO prompts for the Void, Nebula and Electric Blue Panther skins. Those three skins are by other modders and aren't included here.
+[Void-Nebula-Electric-Blue-Extras.zip](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Void-Nebula-Electric-Blue-Extras.zip) adds matching KO prompts, Vibranium Marks and low-health glows for those three Black Panther skins, plus icons for Void and Nebula. The skins themselves are by other modders and aren't included here.
+
+Only turn on the extras for the skin you are using. For Electric Blue, turn off its own Passive file, because the glow here replaces it. For Nebula, turn off any other icon mod.
 
 ## If something goes wrong
 
