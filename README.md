@@ -1,8 +1,33 @@
 # Black Panther skins for Marvel Rivals
 
-Eleven recolours for Black Panther, made for the **Polar Panther** costume and the default suit.
+**Black Lightning**, a full skin with its own effects and sounds, plus eleven recolours. For PC. Only you can see them. Other players see your normal skin.
 
-![All the skins](previews/all-skins.jpg)
+## Black Lightning
+
+![Black Lightning](previews/Black-Lightning.jpg)
+
+**[Download Black Lightning](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Lightning-Panther.zip)** (58 MB zip)
+
+[How to install it](#before-you-start)
+
+Made for the **Polar Panther** costume, so you need to own it to get the full look.
+
+A black suit with blue fur and white lightning. The recolours further down keep the game's own effects and change their colours. Black Lightning has its own:
+
+- **Dash:** a lightning trail. You hear thunder when a dash hits a marked enemy or kills, and it gets louder as you chain them.
+- **Low health:** lightning grows over the suit as you lose health, and covers all of it at 100 health.
+- **Spear:** a solid lightning bolt that bursts where it lands.
+- **Spin kick:** a wheel of lightning.
+- **Ultimate:** a lightning panther, strikes from the sky and a storm under the roar.
+- **The rest:** claws, glowing eyes, KO prompt, Vibranium Mark and icons.
+
+On other costumes you still get the moves and sounds, but not the suit or the lightning that grows over you. The default suit gets blue lines and blue-white eyes. Damisa-Sarki has its own dash sounds in the game, so marked dashes have no thunder there.
+
+## Recolours
+
+Made for the **Polar Panther** costume and the default suit.
+
+![All the recolours](previews/all-skins.jpg)
 
 | Skin | Look | Download |
 |---|---|---|
@@ -18,7 +43,7 @@ Eleven recolours for Black Panther, made for the **Polar Panther** costume and t
 | Black Opal | Full opal shift with copper | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Opal-Panther.zip) |
 | Nightshade | Violet with poison green | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Nightshade-Panther.zip) |
 
-## What each pack changes
+## What each recolour changes
 
 - The Polar Panther costume and the default suit
 - Claws, dash, spear and ultimate effects
@@ -27,36 +52,39 @@ Eleven recolours for Black Panther, made for the **Polar Panther** costume and t
 - Hero icons and portraits
 - A bigger Vibranium Mark on enemies (its own file, so you can switch it off)
 
-Only you can see the changes. Other players see your normal skin.
+Other Black Panthers in your match get the new effects too, but only on your screen. That goes for Black Lightning as well.
 
 ![Matching KO prompts](previews/ko-prompts.jpg)
 
 ## Before you start
 
-You need to be able to run mods in Marvel Rivals on PC. If you don't yet, get [Repak X](https://github.com/X-zant/Repak-X) or another Marvel Rivals mod manager and follow its setup steps first.
+Mods need to work in your game already. If you've never used one, start with a mod manager such as [Repak X](https://github.com/X-zant/Repak-X) and get that running first. This page only covers adding the skins.
 
 ## Install with a mod manager (easiest)
 
 1. Close Marvel Rivals fully.
-2. Download the zip for the skin you want from the table above.
-3. Drag the zip into your mod manager.
-4. Turn on both files: the skin and its Vibranium Mark.
-5. Start the game and pick Black Panther.
+2. Download the zip for the skin you want from the links above.
+3. Turn off any other Black Panther skin, and any other Black Panther or kill sound mod.
+4. Drag the zip into your mod manager and install everything in it.
+5. Turn it all on. Black Lightning is six mods: five start with `BlackLightning`, the sixth is `Black Panther - Thunder Chain Dash Sounds`. A recolour is two: the skin and its Vibranium Mark.
+6. Start the game, pick Black Panther and put on the **Polar Panther** costume. The recolours work on the default suit too.
 
 ## Install by hand
 
 1. Close Marvel Rivals fully.
-2. Open the game's folder. In Steam: right-click Marvel Rivals, then **Manage**, then **Browse local files**.
-3. Go to `MarvelGame\Marvel\Content\Paks`.
-4. Open the `~mods` folder. If it isn't there, make a folder with exactly that name.
-5. Copy everything from the zip into `~mods`. Each mod is three files (`.pak`, `.ucas` and `.utoc`) and needs all three.
-6. Start the game.
+2. Download the zip, right-click it and choose **Extract All**.
+3. Open the game's folder. In Steam: right-click Marvel Rivals, then **Manage**, then **Browse local files**.
+4. Go to `MarvelGame\Marvel\Content\Paks`.
+5. Open the `~mods` folder. If it isn't there, make a folder with exactly that name.
+6. Take out the files of any other Black Panther skin, and any other Black Panther or kill sound mod.
+7. Copy every `.pak`, `.ucas` and `.utoc` file from the zip into `~mods`. Black Lightning has 16 files, a recolour has 6.
+8. Start the game, pick Black Panther and put on the **Polar Panther** costume. The recolours work on the default suit too.
 
 ## Changing skin
 
 Use **one skin at a time**. They all change the same files, so two at once will clash. Close the game, turn the old one off, then turn the new one on.
 
-To remove a skin, close the game and delete its files from `~mods`.
+To remove a skin, close the game and delete it in your mod manager, or delete its files from `~mods`.
 
 ## Extras for Void, Nebula and Electric Blue
 
@@ -66,11 +94,13 @@ Only turn on the extras for the skin you are using. For Electric Blue, turn off 
 
 ## If something goes wrong
 
-- **The game crashes after an update:** turn the skin off. Big game updates change the file format, and the skins need rebuilding for the new version.
-- **Nothing changed in game:** check all three files are in `~mods`, and that no other Black Panther skin is on.
-- **Colours look mixed:** two Panther mods are on at the same time.
+- **The game crashes or sounds go missing after an update:** turn the skin off until there is a new version here. Black Lightning's sound mod is the one most likely to need it.
+- **Nothing changed in game:** check that all the files are in `~mods` and that no other Black Panther skin is on. If no mod at all works, the problem is your mod setup and not the skin.
+- **The moves changed but the suit didn't:** put on the Polar Panther costume.
+- **No thunder in the practice range:** turn cooldowns on there.
+- **Colours look mixed:** two Black Panther skins are on at the same time. Turn one off.
 
-Built for game version 1.1.4228930 (Season 11.5).
+Black Lightning was made for the game version of 24 December 2026 (1.1.4265000). The recolours are from 21 December, one version earlier (1.1.4228930).
 
 ## Good to know
 
