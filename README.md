@@ -8,7 +8,9 @@
 
 <a href="https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Lightning-Panther.zip"><img src="previews/download-black-lightning.png" alt="Download Black Lightning" width="560"></a>
 
-58 MB zip. [How to install it](#before-you-start)
+58 MB zip, for PC. Never used mods before? Get [Repak X](https://github.com/X-zant/Repak-X) running first, then read [how to install it](#before-you-start).
+
+Use the blue button. The green **Code** button at the top does not have the skins in it.
 
 Made for the **Polar Panther** costume, so you need to own it to get the full look.
 
@@ -27,20 +29,20 @@ On other costumes you still get the moves and sounds, but not the suit or the li
 
 ![Black Lightning, the Mythic skin, and the eleven recolours](previews/all-skins-mythic.jpg)
 
-| Skin | Tier | Look | Download |
+| Skin | Download | Tier | Look |
 |---|---|---|---|
-| **Black Lightning** | **MYTHIC** | **Black suit, blue fur, white lightning. Its own moves and sounds** | **[Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Lightning-Panther.zip)** |
-| Vice | Recolour | Coral and hot pink crystal, teal metal | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Vice-Panther.zip) |
-| Eclipse | Recolour | Molten amber on black, bronze trim | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Eclipse-Panther.zip) |
-| Blood Moon | Recolour | Ruby crystal, cold steel | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Blood-Moon-Panther.zip) |
-| Lapis | Recolour | Royal blue ice, gold trim, navy fur | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Lapis-Panther.zip) |
-| Black Ice | Recolour | Frost-white crystal, gunmetal, white fur | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Ice-Panther.zip) |
-| Aurora | Recolour | Teal, green and violet | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Aurora-Panther.zip) |
-| Frostfire | Recolour | Half fire, half ice | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Frostfire-Panther.zip) |
-| Kintsugi | Recolour | Black glass with gold cracks | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Kintsugi-Panther.zip) |
-| Afterglow | Recolour | Violet, pink and orange sunset | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Afterglow-Panther.zip) |
-| Black Opal | Recolour | Full opal shift with copper | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Opal-Panther.zip) |
-| Nightshade | Recolour | Violet with poison green | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Nightshade-Panther.zip) |
+| **Black Lightning** | **[Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Lightning-Panther.zip)** | **MYTHIC** | **Black suit, blue fur, white lightning. Its own moves and sounds** |
+| Vice | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Vice-Panther.zip) | Recolour | Coral and hot pink crystal, teal metal |
+| Eclipse | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Eclipse-Panther.zip) | Recolour | Molten amber on black, bronze trim |
+| Blood Moon | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Blood-Moon-Panther.zip) | Recolour | Ruby crystal, cold steel |
+| Lapis | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Lapis-Panther.zip) | Recolour | Royal blue ice, gold trim, navy fur |
+| Black Ice | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Ice-Panther.zip) | Recolour | Frost-white crystal, gunmetal, white fur |
+| Aurora | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Aurora-Panther.zip) | Recolour | Teal, green and violet |
+| Frostfire | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Frostfire-Panther.zip) | Recolour | Half fire, half ice |
+| Kintsugi | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Kintsugi-Panther.zip) | Recolour | Black glass with gold cracks |
+| Afterglow | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Afterglow-Panther.zip) | Recolour | Violet, pink and orange sunset |
+| Black Opal | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Black-Opal-Panther.zip) | Recolour | Full opal shift with copper |
+| Nightshade | [Download](https://github.com/Workerant-max/black-panther-skins/releases/latest/download/Nightshade-Panther.zip) | Recolour | Violet with poison green |
 
 The recolours are made for the **Polar Panther** costume and the default suit.
 
