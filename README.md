@@ -12,6 +12,10 @@
 
 Use the blue button. The green **Code** button at the top does not have the skins in it.
 
+**This is how it looks in the game:**
+
+![Black Lightning in the practice range: spear explosion, dash, spin kick, low health, ultimate and landing strikes](previews/Black-Lightning-moves.webp)
+
 Made for the **Polar Panther** costume, so you need to own it to get the full look.
 
 A black suit with blue fur and white lightning. The recolours further down keep the game's own effects and change their colours. Black Lightning has its own:
